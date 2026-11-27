@@ -18,7 +18,6 @@
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=flat&logo=google&logoColor=white)
 
-- **Python:** Pandas, NumPy, TensorFlow, Keras
 - **AI:** Multimodal LLMs, NLP, Computer Vision
 - **Document Intelligence:** OCR, Google Document AI
 - **Data Quality:** Entity Resolution
