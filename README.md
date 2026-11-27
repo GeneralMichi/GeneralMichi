@@ -53,7 +53,6 @@
 ## 🏆 Achievements
 
 - 🥈 **2nd Place** — HackDef 2020
-- 🥈 **2nd Place** — PwnTillDawn Mexico 2019
 - 🥉 **3rd Place** — Tulum Crypto Fest 2023
 
 ## 📫 Connect
