@@ -45,6 +45,16 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
+## 📂 Featured Public Projects
+
+| Project | Focus | Core Stack |
+| :--- | :--- | :--- |
+| [**pokemon-strategy-agent**](https://github.com/GeneralMichi/pokemon-strategy-agent) | Autonomous competitive strategy agent with deterministic tactical engine & 2-tier async caching | Python, Google ADK, Gemini, httpx, Pydantic |
+| [**job-auto-apply-pipeline**](https://github.com/GeneralMichi/job-auto-apply-pipeline) | Hybrid multi-board job scraping, Gemini Structured Outputs filtering & safe Auto-Apply | Python, Playwright, JobSpy, Gemini, SQLite, Discord |
+| [**kellu-slogan-llm**](https://github.com/GeneralMichi/kellu-slogan-llm) | Stacked BiLSTM Spanish brand slogan language model trained on 10k slogans across 16 verticals | Python, TensorFlow/Keras, NLTK, TensorFlow.js |
+| [**WorkSchools**](https://github.com/GeneralMichi/WorkSchools) | 4-class animation style image classifier (3D, Anime, StopMotion, Cartoon) with HDF5 streaming | Python, TensorFlow/Keras CNN, OpenCV, h5py |
+| [**GPTpost**](https://github.com/GeneralMichi/GPTpost) | Full-stack AI brand identity & slogan generator combining PHP/MySQL, Flask/Keras, TF.js & OpenAI | PHP, MySQL, Python Flask, TensorFlow.js, OpenAI |
+
 ## 🎓 Education
 
 **B.S. in Communications and Electronics Engineering (Computing Specialty)** — ESIME Zacatenco (IPN)
