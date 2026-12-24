@@ -11,7 +11,7 @@
 
 ### What I'm Building
 
-- Architecting **multimodal document intelligence pipelines** with Gemini, Document AI, Python, and n8n, as well as scalable financial data workflows at **Engen Capital (DevApps)**.
+- Architecting **multimodal document intelligence pipelines** with Gemini, Document AI, Python, and n8n, as well as scalable financial data workflows at **Engen Capital**.
 - Building **desktop automation tools** with Python, Tauri, and Rust/React, and developing data pipelines at **SLM**.
 
 ### Tech Stack
